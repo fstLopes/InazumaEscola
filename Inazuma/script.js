@@ -12,7 +12,7 @@ document.getElementById("EDU").addEventListener("click", mudarEndou);
 function mudarGouenji() {
     const texto = document.getElementById("textoGouenji");
     const imagem = document.getElementById("Gouenji");
-    texto.textContent = "Tecnicas: Tornado de Fogo, Elemento: Fogo 🔥; Furacão Dragão, Elemento: Fogo 🔥; Gol Relâmpago, Elemento: Vento 🌫️; Gol Relâmpago 1, Elemento: Vento 🌫️; Catavento de Fogo, Elemento: Fogo 🔥; Relâmpago Destruidor, Elemento: Vento 🌫️; Tempestade Explosiva, Elemento: Fogo 🔥; Fogo Cruzado, Elemento: Fogo/Vento 🔥🌫️; A Terra, Elemento: Montanha ⛰️; Hélice Dinamite, Elemento: Fogo 🔥; Tempestade do Tigre, Elemento: Fogo 🔥; Grande Incendio, Elemento: Fogo 🔥; Corrente de Jato, Elemento: Vento 🌫️";
+    texto.textContent = "Tecnicas: Tornado de Fogo, Elemento: Fogo 🔥\n; Furacão Dragão, Elemento: Fogo 🔥\n; Gol Relâmpago, Elemento: Vento 🌫️\n; Gol Relâmpago 1, Elemento: Vento 🌫️\n; Catavento de Fogo, Elemento: Fogo 🔥\n; Relâmpago Destruidor, Elemento: Vento 🌫️\n; Tempestade Explosiva, Elemento: Fogo 🔥\n; Fogo Cruzado, Elemento: Fogo/Vento 🔥🌫️\n; A Terra, Elemento: Montanha ⛰️\n; Hélice Dinamite, Elemento: Fogo 🔥\n; Tempestade do Tigre, Elemento: Fogo 🔥\n; Grande Incendio, Elemento: Fogo 🔥\n; Corrente de Jato, Elemento: Vento 🌫️";
     imagem.src = "imagens/GouenjiJapao.png";
     imagem.alt = "Gouenji usando suas técnicas";
 }
